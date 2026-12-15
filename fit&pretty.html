@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FIT & PRETTY | Activewear para mujer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --cream: #fbf7f1;
+    --beige: #eee3d5;
+    --orange: #d9824b;
+    --brown: #49362d;
+    --text: #3e332d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+.top-banner {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+header {
+    background: var(--cream);
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px #00000008;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cart-button {
+    background: var(--orange);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 19px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+    linear-gradient(90deg, #33241fdb, #33241f45),
+    url('https://images.unsplash.com/photo-1518310383802-4c5a4e3b8f9f?auto=format&fit=crop&w=1800&q=85') center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero small {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 67px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero p {
+    line-height: 1.8;
+    font-size: 15px;
+    max-width: 420px;
+    margin-bottom: 28px;
+}
+
+.main-button {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+    padding: 15px 27px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+}
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 30px 7%;
+    background: white;
+    text-align: center;
+    gap: 15px;
+}
+
+.benefit {
+    padding: 12px;
+}
+
+.benefit strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.benefit p {
+    font-size: 12px;
+    color: #85776e;
+}
+
+.section {
+    padding: 65px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: var(--orange);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #877970;
+    font-size: 14px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background: white;
+    border: 1px solid #e8dbce;
+    color: var(--brown);
+    padding: 11px 19px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--orange);
+    color: white;
+    border-color: var(--orange);
+}
+
+.tools {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.tools input,
+.tools select {
+    border: 1px solid #e5d9cd;
+    background: white;
+    border-radius: 10px;
+    padding: 12px 15px;
+    outline: none;
+    color: var(--text);
+}
+
+.tools input {
+    width: 65%;
+}
+
+.tools select {
+    width: 35%;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px 18px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: .25s;
+    box-shadow: 0 5px 20px #49362d0a;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    background: var(--beige);
+}
+
+.product-info {
+    padding: 17px;
+}
+
+.product-category {
+    font-size: 10px;
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin: 7px 0;
+}
+
+.product-description {
+    font-size: 11px;
+    color: #897d75;
+    margin-bottom: 12px;
+}
+
+.product-price {
+    font-weight: 800;
+    font-size: 17px;
+    margin-bottom: 13px;
+}
+
+.product-controls select {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #e8ded5;
+    border-radius: 7px;
+    background: white;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.add-button {
+    width: 100%;
+    background: var(--brown);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background: var(--orange);
+}
+
+.about {
+    background: var(--beige);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.about img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    margin: 15px 0;
+}
+
+.about-text p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #76675e;
+    margin-bottom: 20px;
+}
+
+footer {
+    background: var(--brown);
+    color: white;
+    padding: 45px 7%;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #e4d6cb;
+    line-height: 1.8;
+}
+
+/* CARRITO */
+
+.cart-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #00000070;
+    z-index: 30;
+}
+
+.cart-overlay.show {
+    display: block;
+}
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    width: min(420px, 100%);
+    height: 100vh;
+    background: white;
+    z-index: 31;
+    padding: 25px;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-panel.show {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 18px;
+}
+
+.cart-header h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px 0;
+}
+
+.cart-item {
+    display: flex;
+    gap: 13px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 75px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.cart-item-info p {
+    font-size: 11px;
+    color: #84766d;
+    margin-bottom: 5px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.quantity-controls button {
+    border: 1px solid #e5d9cd;
+    background: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.remove-button {
+    background: none;
+    border: none;
+    color: #b96335;
+    font-size: 11px;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+.cart-footer {
+    border-top: 1px solid #eee;
+    padding-top: 18px;
+}
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.total-line.final {
+    font-size: 18px;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.checkout-button {
+    width: 100%;
+    background: var(--orange);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #897d75;
+    padding: 45px 10px;
+    font-size: 13px;
+}
+
+@media(max-width: 1000px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-wrap: wrap;
+        padding: 15px 5%;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 50px 7%;
+    }
+
+    .benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px 10px;
+    }
+
+    .product-image {
+        height: 210px;
+    }
+
+    .tools {
+        flex-direction: column;
+    }
+
+    .tools input,
+    .tools select {
+        width: 100%;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .about img {
+        height: 280px;
+    }
+}
+
+@media(max-width: 380px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-banner">
+    ENVÍO GRATIS EN COMPRAS MAYORES A $1,200 MXN
+</div>
+
+<header>
+    <div class="logo">FIT <span>&</span> PRETTY</div>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Colección</a>
+        <a href="#nosotras">Nosotras</a>
+    </nav>
+
+    <button class="cart-button" onclick="openCart()">
+        🛍 Carrito (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <small>Tu estilo, tu fuerza, tu esencia</small>
+        <h1>Feel good.<br>Look pretty.</h1>
+        <p>
+            Ropa deportiva diseñada para acompañarte en cada movimiento.
+            Siéntete cómoda, segura y bonita mientras alcanzas tus metas.
+        </p>
+        <a href="#productos" class="main-button">DESCUBRE LA COLECCIÓN</a>
+    </div>
+</section>
+
+<section class="benefits">
+    <div class="benefit">
+        <strong>♡ Buena calidad</strong>
+        <p>Prendas cómodas para acompañar tu rutina.</p>
+    </div>
+
+    <div class="benefit">
+        <strong>✦ Bonita y femenina</strong>
+        <p>Diseños que combinan estilo y comodidad.</p>
+    </div>
+
+    <div class="benefit">
+        <strong>₊˚ Precio accesible</strong>
+        <p>Siéntete increíble sin gastar de más.</p>
+    </div>
+</section>
+
+<section class="section" id="productos">
+
+    <div class="section-heading">
+        <span>SHOP THE COLLECTION</span>
+        <h2>Encuentra tu favorito</h2>
+        <p>Prendas deportivas para mujeres que aman sentirse bien.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" onclick="filterProducts('Todos',this)">Todos</button>
+        <button class="filter-btn" onclick="filterProducts('Leggings',this)">Leggings</button>
+        <button class="filter-btn" onclick="filterProducts('Tops',this)">Tops</button>
+        <button class="filter-btn" onclick="filterProducts('Shorts',this)">Shorts y bikers</button>
+        <button class="filter-btn" onclick="filterProducts('Conjuntos',this)">Conjuntos</button>
+        <button class="filter-btn" onclick="filterProducts('Sudaderas',this)">Sudaderas</button>
+    </div>
+
+    <div class="tools">
+        <input type="text" id="search" placeholder="Buscar una prenda..." oninput="renderProducts()">
+
+        <select id="sort" onchange="renderProducts()">
+            <option value="default">Ordenar por precio</option>
+            <option value="low">Menor a mayor</option>
+            <option value="high">Mayor a menor</option>
+        </select>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+
+</section>
+
+<section class="section about" id="nosotras">
+
+    <img
+        src="https://www.pexels.com/photo/a-woman-wearing-sports-bra-and-leggings-7880216/"
+        alt="Mujer usando ropa deportiva"
+    >
+
+    <div class="about-text">
+        <span>ABOUT FIT & PRETTY</span>
+        <h2>Sentirte bien también es parte del entrenamiento.</h2>
+
+        <p>
+            FIT & PRETTY nace para todas las mujeres que buscan sentirse
+            cómodas, seguras y bonitas mientras hacen lo que más les gusta.
+        </p>
+
+        <p>
+            Nuestra propuesta combina tres elementos:
+            buena calidad, diseños bonitos y precios accesibles.
+            Porque verte y sentirte increíble no debería costar una fortuna.
+        </p>
+
+        <a href="#productos" class="main-button">CONOCE NUESTRAS PRENDAS</a>
+    </div>
+
+</section>
+
+<footer>
+    <h2>FIT & PRETTY</h2>
+    <p>Buena, bonita y accesible.</p>
+    <p>Activewear hecho para mujeres que se mueven con confianza.</p>
+    <p style="margin-top:25px;">© 2026 FIT & PRETTY. Todos los derechos reservados.</p>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+
+    <div class="cart-header">
+        <h2>Tu carrito ♡</h2>
+        <button class="close-cart" onclick="closeCart()">×</button>
+    </div>
+
+    <div class="cart-items" id="cart-items"></div>
+
+    <div class="cart-footer">
+        <div class="total-line">
+            <span>Subtotal</span>
+            <span id="subtotal">$0.00</span>
+        </div>
+
+        <div class="total-line">
+            <span>Envío</span>
+            <span id="shipping">$0.00</span>
+        </div>
+
+        <div class="total-line final">
+            <span>Total</span>
+            <span id="total">$0.00</span>
+        </div>
+
+        <button class="checkout-button" onclick="checkout()">
+            FINALIZAR COMPRA
+        </button>
+    </div>
+
+</aside>
+
+<script>
+
+const products = [
+
+    // SECCIÓN 1: LEGGINGS
+
+    {
+        id:1,
+        name:"Legging Sculpt Black",
+        category:"Leggings",
+        price:499,
+        description:"Legging de cintura alta y ajuste cómodo.",
+        image:"https://www.nike.ae/dw/image/v2/BDVB_PRD/on/demandware.static/-/Sites-akeneo-master-catalog/default/dwda64458c/nk/01f/d/3/2/6/8/01fd3268_accd_4c83_a57d_9cfd7b45ab5f.png"
+    },
+
+    {
+        id:2,
+        name:"Legging Sky Blue",
+        category:"Leggings",
+        price:479,
+        description:"Legging deportivo de tela flexible.",
+        image:"https://flagnorfail.com/cdn/shop/products/TEAL_0001_Layer13.jpg?v=1755119508&width=1350"
+    },
+
+    // SECCIÓN 2: TOPS
+
+    {
+        id:3,
+        name:"Top Essential White",
+        category:"Tops",
+        price:279,
+        description:"Top deportivo de diseño minimalista.",
+        image:"https://ameliaactivewear.com/cdn/shop/products/AllisonSportsBra-White3.jpg?v=1678834349&width=1080"
+    },
+
+    {
+        id:4,
+        name:"Top Active Sage",
+        category:"Tops",
+        price:299,
+        description:"Top corto con espalda deportiva.",
+        image:"https://www.nepoagymwomen.com/cdn/shop/products/880b3864abe6efc7ad4ef460012ded20_800x.jpg?v=1674973830"
+    },
+
+    // SECCIÓN 3: SHORTS Y BIKERS
+
+    {
+        id:5,
+        name:"Biker Fit Black",
+        category:"Shorts",
+        price:329,
+        description:"Biker de cintura alta.",
+        image:"https://us.womensbest.com/cdn/shop/files/Power_CyclingShorts_Black_01_800x.jpg?v=1705495388"
+    },
+
+    {
+        id:6,
+        name:"Biker Sport Black",
+        category:"Shorts",
+        price:349,
+        description:"Short ajustado para entrenamientos.",
+        image:"https://www.svensktkosttillskott.se/bilder/drop_of_mindfulness_ultimate_bike_shorts_70090_600x600.jpg"
+    },
+
+    // SECCIÓN 4: CONJUNTOS
+
+    {
+        id:7,
+        name:"Set Pretty Lavender",
+        category:"Conjuntos",
+        price:699,
+        description:"Conjunto deportivo de dos piezas.",
+        image:"https://hunnit.com/cdn/shop/products/zen-seamless-leggings-and-2-in-1-crop-top-co-ord-set-581562.jpg?v=1736493536"
+    },
+
+    {
+        id:8,
+        name:"Set Active Sage",
+        category:"Conjuntos",
+        price:749,
+        description:"Conjunto de top y leggings.",
+        image:"https://ivlcollective.com/cdn/shop/articles/Tezza-3591_67bb9f4c-07b2-4960-a252-159cca72becf.jpg?v=1712083658"
+    },
+
+    // SECCIÓN 5: SUDADERAS
+
+    {
+        id:9,
+        name:"Hoodie Cozy Black",
+        category:"Sudaderas",
+        price:549,
+        description:"Sudadera cómoda para tus entrenamientos.",
+        image:"https://cdn.shopify.com/s/files/1/0618/9462/3460/products/1-40_000c88c8-fea1-470e-b8a9-61f5ce4f17a0.jpg?crop=center&format=webp&height=1200&v=1661330069&width=960"
+    },
+
+    {
+        id:10,
+        name:"Hoodie Active Yellow",
+        category:"Sudaderas",
+        price:579,
+        description:"Sudadera ligera y deportiva.",
+        image:"https://content.dare2b.com/DWT456_ZKI/550/DWT456_ZKI_01_bynder_defined_type_model_011771961789.jpg"
+    }
+
+];
+
+let currentCategory = "Todos";
+
+let cart = JSON.parse(localStorage.getItem("fitPrettyCart")) || [];
+
+function money(value) {
+    return value.toLocaleString("es-MX", {
+        style:"currency",
+        currency:"MXN"
+    });
+}
+
+// MOSTRAR PRODUCTOS
+
+function renderProducts() {
+
+    const grid = document.getElementById("product-grid");
+
+    const search = document.getElementById("search").value.toLowerCase();
+
+    const sort = document.getElementById("sort").value;
+
+    let filtered = products.filter(product => {
+
+        const matchesCategory =
+            currentCategory === "Todos" ||
+            product.category === currentCategory;
+
+        const matchesSearch =
+            product.name.toLowerCase().includes(search) ||
+            product.category.toLowerCase().includes(search);
+
+        return matchesCategory && matchesSearch;
+
+    });
+
+    if(sort === "low") {
+        filtered.sort((a,b)=>a.price-b.price);
+    }
+
+    if(sort === "high") {
+        filtered.sort((a,b)=>b.price-a.price);
+    }
+
+    if(filtered.length === 0) {
+        grid.innerHTML = "<p>No encontramos productos con esa búsqueda ♡</p>";
+        return;
+    }
+
+    grid.innerHTML = filtered.map(product => `
+
+        <article class="product-card">
+
+            <img
+                class="product-image"
+                src="${product.image}"
+                alt="${product.name}"
+                loading="lazy"
+            >
+
+            <div class="product-info">
+
+                <span class="product-category">${product.category}</span>
+
+                <h3>${product.name}</h3>
+
+                <p class="product-description">${product.description}</p>
+
+                <div class="product-price">${money(product.price)}</div>
+
+                <select id="size-${product.id}">
+                    <option value="CH">Talla CH</option>
+                    <option value="M">Talla M</option>
+                    <option value="G">Talla G</option>
+                    <option value="EG">Talla EG</option>
+                </select>
+
+                <button class="add-button" onclick="addToCart(${product.id})">
+                    AGREGAR AL CARRITO +
+                </button>
+
+            </div>
+
+        </article>
+
+    `).join("");
+
+}
+
+// FILTRAR POR CATEGORÍA
+
+function filterProducts(category,button) {
+
+    currentCategory = category;
+
+    document.querySelectorAll(".filter-btn").forEach(btn=>{
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    renderProducts();
+}
+
+// AGREGAR AL CARRITO
+
+function addToCart(id) {
+
+    const product = products.find(p=>p.id===id);
+
+    const size = document.getElementById(`size-${id}`).value;
+
+    const existing = cart.find(item=>
+        item.id===id && item.size===size
+    );
+
+    if(existing) {
+        existing.quantity++;
+    } else {
+        cart.push({
+            id:product.id,
+            name:product.name,
+            price:product.price,
+            image:product.image,
+            size:size,
+            quantity:1
+        });
+    }
+
+    saveCart();
+    renderCart();
+
+    alert("¡Producto agregado a tu carrito! ♡");
+}
+
+// GUARDAR CARRITO
+
+function saveCart() {
+    localStorage.setItem("fitPrettyCart",JSON.stringify(cart));
+}
+
+// MOSTRAR CARRITO
+
+function renderCart() {
+
+    const container = document.getElementById("cart-items");
+
+    const count = cart.reduce((sum,item)=>sum+item.quantity,0);
+
+    document.getElementById("cart-count").textContent=count;
+
+    if(cart.length===0) {
+
+        container.innerHTML=`
+            <div class="empty-cart">
+                Tu carrito está esperando tus favoritos ♡
+            </div>
+        `;
+
+    } else {
+
+        container.innerHTML=cart.map(item=>`
+
+            <div class="cart-item">
+
+                <img src="${item.image}" alt="${item.name}">
+
+                <div class="cart-item-info">
+
+                    <h4>${item.name}</h4>
+
+                    <p>Talla: ${item.size}</p>
+
+                    <strong>${money(item.price*item.quantity)}</strong>
+
+                    <div class="quantity-controls">
+
+                        <button onclick="changeQuantity(${item.id},'${item.size}',-1)">−</button>
+
+                        <span>${item.quantity}</span>
+
+                        <button onclick="changeQuantity(${item.id},'${item.size}',1)">+</button>
+
+                    </div>
+
+                    <button class="remove-button"
+                    onclick="removeItem(${item.id},'${item.size}')">
+                        Eliminar producto
+                    </button>
+
+                </div>
+
+            </div>
+
+        `).join("");
+
+    }
+
+    updateTotals();
+}
+
+// CAMBIAR CANTIDAD
+
+function changeQuantity(id,size,change) {
+
+    const item=cart.find(p=>p.id===id && p.size===size);
+
+    if(!item) return;
+
+    item.quantity+=change;
+
+    if(item.quantity<=0) {
+        cart=cart.filter(p=>!(p.id===id && p.size===size));
+    }
+
+    saveCart();
+    renderCart();
+}
+
+// ELIMINAR PRODUCTO
+
+function removeItem(id,size) {
+
+    cart=cart.filter(p=>!(p.id===id && p.size===size));
+
+    saveCart();
+    renderCart();
+}
+
+// CALCULAR TOTALES
+
+function updateTotals() {
+
+    const subtotal=cart.reduce(
+        (sum,item)=>sum+item.price*item.quantity,0
+    );
+
+    const shipping=subtotal===0 || subtotal>=1200 ? 0 : 99;
+
+    document.getElementById("subtotal").textContent=money(subtotal);
+
+    document.getElementById("shipping").textContent=
+        shipping===0 && subtotal>0 ? "GRATIS" : money(shipping);
+
+    document.getElementById("total").textContent=money(subtotal+shipping);
+}
+
+// ABRIR Y CERRAR CARRITO
+
+function openCart() {
+    document.getElementById("cart-panel").classList.add("show");
+    document.getElementById("cart-overlay").classList.add("show");
+}
+
+function closeCart() {
+    document.getElementById("cart-panel").classList.remove("show");
+    document.getElementById("cart-overlay").classList.remove("show");
+}
+
+// FINALIZAR COMPRA
+
+function checkout() {
+
+    if(cart.length===0) {
+        alert("Tu carrito está vacío ♡");
+        return;
+    }
+
+    const subtotal=cart.reduce(
+        (sum,item)=>sum+item.price*item.quantity,0
+    );
+
+    const shipping=subtotal>=1200 ? 0 : 99;
+
+    alert(
+        "¡Gracias por elegir FIT & PRETTY! ♡\n\n"+
+        "Total de tu pedido: "+money(subtotal+shipping)+
+        "\n\nEsta es una compra de demostración. No se realizó ningún cobro."
+    );
+
+    cart=[];
+
+    saveCart();
+    renderCart();
+    closeCart();
+}
+
+// INICIAR PÁGINA
+
+renderProducts();
+renderCart();
+
+</script>
+
+</body>
+</html>
